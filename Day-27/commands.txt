@@ -1,0 +1,45 @@
+# Day 27: Commands
+
+# Check current directory
+pwd
+
+# List files
+ls
+
+# Create files
+touch app.log
+touch users.txt
+touch numbers.txt
+
+# Read files
+cat app.log
+less app.log
+head app.log
+tail app.log
+tail -f app.log
+
+# Search text
+grep "ERROR" app.log
+grep -i "error" app.log
+grep -n "ERROR" app.log
+grep -c "ERROR" app.log
+
+# Extract columns
+cut -d ',' -f 1 users.txt
+cut -d ',' -f 2 users.txt
+
+# Sort data
+sort users.txt
+sort -r users.txt
+sort -n numbers.txt
+
+# Process data using awk
+awk -F ',' '{print $1}' users.txt
+awk -F ',' '{print $2}' users.txt
+
+# Pipes and counting
+cat app.log | grep "ERROR"
+grep "ERROR" app.log | wc -l
+
+# Remove adjacent duplicates
+sort users.txt | uniq
