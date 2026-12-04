@@ -1,3 +1,10 @@
+![Git Workflow](hand-notes/D-26-1.jpg)
+![Git Workflow](hand-notes/D-26-2.jpg)
+![Git Workflow](hand-notes/D-26-3.jpg)
+![Git Workflow](hand-notes/D-26-4.jpg)
+![Git Workflow](hand-notes/D-26-5.jpg)
+
+
 # Day 26: Bash Functions and Arrays Notes
 
 ## 1. What is a Function?
