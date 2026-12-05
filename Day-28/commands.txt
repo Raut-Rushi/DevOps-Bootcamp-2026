@@ -1,0 +1,39 @@
+# Day 28: Commands
+
+# Check current directory
+pwd
+
+# List files
+ls
+
+# Create scripts
+touch environment.sh
+touch daily-report.sh
+
+# Create variables
+APP_NAME="DevOpsApp"
+APP_ENV="production"
+
+# Export variables
+export APP_NAME APP_ENV
+
+# Display variables
+echo "$APP_NAME"
+echo "$APP_ENV"
+
+# Display environment variables
+printenv
+printenv APP_NAME
+printenv APP_ENV
+
+# Display current user
+whoami
+
+# Run scripts
+bash environment.sh
+bash daily-report.sh
+
+# Cron commands (Linux/WSL)
+crontab -l
+crontab -e
+
