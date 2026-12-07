@@ -1,0 +1,20 @@
+# Day 29: Commands
+
+# Check exit code
+echo $?
+
+# Debug script
+bash -x logging.sh
+
+# Output redirection
+echo "Started" > app.log
+echo "Running" >> app.log
+
+# Redirect errors
+ls missing-folder 2> error.log
+
+# Display logs
+cat app.log
+cat error.log
+
+
