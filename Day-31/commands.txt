@@ -1,0 +1,43 @@
+# Day 31 – Docker Commands
+
+## 1. Check Docker Version
+
+docker --version
+
+docker compose version
+
+## 2. Download Nginx Image
+
+docker pull nginx
+
+## 3. List Docker Images
+
+docker images
+
+## 4. Run Nginx Container
+
+docker run -d --name my-nginx -p 8080:80 nginx
+
+## 5. Check Running Containers
+
+docker ps
+
+## 6. Access Nginx
+
+http://localhost:8080
+
+## 7. Stop Container
+
+docker stop my-nginx
+
+## 8. Remove Container
+
+docker rm my-nginx
+
+## 9. Check All Containers
+
+docker ps -a
+
+## 10. Test Docker Installation
+
+docker run hello-world
