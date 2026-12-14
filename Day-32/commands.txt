@@ -1,0 +1,39 @@
+# Day 32 – Docker Commands
+
+## Docker Verification
+docker --version
+docker compose version
+docker ps
+
+## Run Hello World
+docker run hello-world
+
+## Run Ubuntu Container
+docker run -it ubuntu bash
+
+## Commands Inside Container
+cat /etc/os-release
+whoami
+pwd
+ls
+
+## Exit Container
+exit
+
+## Run Container in Background
+docker run -d nginx
+
+## Container Management
+docker ps
+docker ps -a
+docker start CONTAINER_NAME
+docker stop CONTAINER_NAME
+docker restart CONTAINER_NAME
+docker logs CONTAINER_NAME
+docker rm CONTAINER_NAME
+
+## Force Remove Container
+docker rm -f CONTAINER_NAME
+
+## Remove Docker Image
+docker rmi IMAGE_NAME
