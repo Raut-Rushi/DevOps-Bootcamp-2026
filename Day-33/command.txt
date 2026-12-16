@@ -1,0 +1,35 @@
+# Day 33 – Docker Commands
+
+## List Docker Images
+docker images
+
+## Pull Images
+docker pull nginx
+docker pull ubuntu
+
+## Inspect Image
+docker image inspect nginx
+
+## Remove Image
+docker rmi ubuntu
+
+## Tag an Image
+docker tag nginx:latest USERNAME/nginx-demo:v1
+
+## Docker Hub Authentication
+docker login
+
+## Push Image to Docker Hub
+docker push USERNAME/nginx-demo:v1
+
+## Pull Your Published Image
+docker pull USERNAME/nginx-demo:v1
+
+## Verify Images
+docker images
+
+## Important Notes
+- Replace USERNAME with your Docker Hub username.
+- Replace repository and tag names when needed.
+- Authenticate before pushing.
+- Never upload passwords or access tokens to GitHub.
