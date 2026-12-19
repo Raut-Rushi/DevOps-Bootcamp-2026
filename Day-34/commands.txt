@@ -1,0 +1,33 @@
+# Day 34 – Docker Commands
+
+## Create Project
+mkdir -p Day-34/my-web-app
+cd Day-34/my-web-app
+
+## Create Files
+nano index.html
+nano Dockerfile
+
+## Build Image
+docker build -t my-web-app:v1 .
+
+## List Images
+docker images
+
+## Run Container
+docker run -d --name my-web-container -p 8082:80 my-web-app:v1
+
+## Verify Container
+docker ps
+
+## View Logs
+docker logs my-web-container
+
+## Stop Container
+docker stop my-web-container
+
+## Remove Container
+docker rm my-web-container
+
+## Access Application
+http://localhost:8082
