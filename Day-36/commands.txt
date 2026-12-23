@@ -1,0 +1,83 @@
+# Day 36 - Docker Commands with Explanation
+
+## Docker Volume Commands
+
+docker volume create day36-data
+# Creates a Docker volume named day36-data.
+
+docker volume ls
+# Lists all Docker volumes.
+
+docker volume inspect day36-data
+# Shows detailed information about the day36-data volume.
+
+docker volume rm day36-data
+# Removes the specified Docker volume if it is not in use.
+
+docker volume prune
+# Removes unused Docker volumes. Use carefully because data may be deleted.
+
+## Volume Practical Commands
+
+docker run -it --name day36-container1 -v day36-data:/data ubuntu bash
+# Runs Ubuntu interactively and mounts day36-data at /data.
+
+echo "Hello from Docker Volume" > /data/message.txt
+# Creates message.txt and writes text into it inside the container.
+
+cat /data/message.txt
+# Displays the contents of message.txt.
+
+exit
+# Exits the interactive container shell.
+
+docker rm day36-container1
+# Removes the stopped day36-container1 container.
+
+docker run -it --name day36-container2 -v day36-data:/data ubuntu bash
+# Runs a second container using the same volume to access saved data.
+
+## Bind Mount Commands
+
+mkdir -p ~/day36-bind
+# Creates the day36-bind folder in the home directory if it does not exist.
+
+docker run --rm -it -v "$HOME/day36-bind:/data" ubuntu bash
+# Runs Ubuntu and connects the host folder day36-bind to the container folder /data.
+
+echo "Hello from Bind Mount" > /data/hello.txt
+# Creates hello.txt inside the mounted folder and writes text into it.
+
+cat /data/hello.txt
+# Displays the contents of hello.txt inside the container.
+
+cat ~/day36-bind/hello.txt
+# Displays the file contents from the host Ubuntu folder.
+
+## Useful Docker Commands
+
+docker ps
+# Lists currently running containers.
+
+docker ps -a
+# Lists all containers, including stopped containers.
+
+docker stop day36-container2
+# Stops the running day36-container2 container.
+
+docker rm day36-container2
+# Removes the stopped day36-container2 container.
+
+## Important Syntax
+
+-v day36-data:/data
+# Mounts the Docker volume day36-data to the container directory /data.
+
+-v "$HOME/day36-bind:/data"
+# Mounts the host folder to the container directory /data.
+
+--rm
+# Automatically removes the container after it exits.
+
+-it
+# Enables interactive terminal access.
